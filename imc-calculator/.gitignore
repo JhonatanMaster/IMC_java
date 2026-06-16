@@ -1,0 +1,13 @@
+# Diretorio de saida do Maven (binarios compilados, JARs e relatorios de teste)
+target/
+
+# Arquivos de configuracao de IDEs
+.idea/
+*.iml
+.vscode/
+*.classpath
+*.project
+.settings/
+
+# Logs
+*.log
