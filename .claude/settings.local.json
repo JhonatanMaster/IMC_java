@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn test *)",
+      "Bash(java -version)",
+      "Read(//usr/**)",
+      "Read(//opt/**)",
+      "Read(//home/jhonatan/.sdkman/candidates/maven/current/bin/**)",
+      "Bash(apt list *)",
+      "Bash(dpkg -l)",
+      "Bash(curl -s -o /tmp/maven.tar.gz https://downloads.apache.org/maven/maven-3/3.9.9/binaries/apache-maven-3.9.9-bin.tar.gz)",
+      "Bash(tar -xzf /tmp/maven.tar.gz -C /tmp/)",
+      "Bash(/tmp/apache-maven-3.9.9/bin/mvn test *)",
+      "Bash(curl -fsSL \"https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.9.9/apache-maven-3.9.9-bin.tar.gz\" -o /tmp/maven.tar.gz)",
+      "Bash(/tmp/apache-maven-3.9.9/bin/mvn -version)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
+    ]
+  }
+}
